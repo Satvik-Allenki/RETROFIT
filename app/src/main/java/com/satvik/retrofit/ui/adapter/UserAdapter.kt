@@ -8,6 +8,7 @@ import com.satvik.retrofit.data.model.User
 import com.satvik.retrofit.databinding.ItemUserBinding
 
 
+
 class UserAdapter(private val users: List<User>) :
     RecyclerView.Adapter<UserAdapter.UserViewHolder>() {
 
